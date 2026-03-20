@@ -49,7 +49,7 @@
     // 1. Fetch data from the Public REST Countries API
     async function loadCountries() {
         try {
-            const response = await fetch('https://restcountries.com/v3.1/all');
+            const response = await fetch('https://restcountries.com/v3.1/independent?status=true');
             const countries = await response.json();
             const select = document.getElementById('countrySelect');
             select.innerHTML = '<option value="">Select a country...</option>';
